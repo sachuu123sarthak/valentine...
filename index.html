@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kasturi ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+html{scroll-behavior:smooth;}
+
+body{
+  background:radial-gradient(circle at top,#2b004f,#000);
+  color:white;
+  overflow-x:hidden;
+}
+
+/* BACKGROUND KASTURI TEXT */
+.bg-text{
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+}
+
+.bg-text span{
+  position:absolute;
+  font-size:90px;
+  font-weight:700;
+  color:rgba(255,182,219,0.06);
+  animation:drift linear infinite;
+  white-space:nowrap;
+}
+
+@keyframes drift{
+  from{transform:translateX(-120%);}
+  to{transform:translateX(120%);}
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:10px;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:8px;
+  flex-wrap:wrap;
+  z-index:10;
+}
+
+nav a{
+  color:#ffd6ea;
+  text-decoration:none;
+  font-size:12px;
+  padding:6px 12px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(8px);
+}
+
+/* SECTIONS */
+section{
+  min-height:100vh;
+  padding:90px 20px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  position:relative;
+  z-index:2;
+}
+
+.glass{
+  background:rgba(255,255,255,0.12);
+  backdrop-filter:blur(16px);
+  border-radius:30px;
+  padding:40px;
+  max-width:900px;
+  box-shadow:0 0 40px rgba(255,133,194,0.2);
+}
+
+h1,h2{
+  color:#ffb3da;
+  margin-bottom:25px;
+}
+
+p{
+  font-size:18px;
+  line-height:1.9;
+  margin-bottom:18px;
+}
+
+/* FLOATING HEARTS */
+.floating span{
+  position:fixed;
+  bottom:-40px;
+  font-size:22px;
+  animation:float linear infinite;
+  opacity:0.8;
+  z-index:1;
+}
+
+@keyframes float{
+  0%{transform:translateY(0) scale(0.7);opacity:0;}
+  50%{opacity:1;}
+  100%{transform:translateY(-120vh) scale(1.5);opacity:0;}
+}
+
+/* JOURNEY */
+.journey{
+  position:relative;
+  max-width:600px;
+  width:100%;
+  height:120px;
+  margin-top:25px;
+}
+
+.city{
+  position:absolute;
+  top:0;
+  font-size:14px;
+  color:#ffd6ea;
+}
+
+#munger{left:0;}
+#orissa{right:0;}
+
+.path{
+  position:absolute;
+  top:50px;
+  width:100%;
+  height:2px;
+  background:rgba(255,255,255,0.3);
+}
+
+.heart-travel{
+  position:absolute;
+  top:35px;
+  font-size:26px;
+  animation:travel 6s linear infinite;
+}
+
+@keyframes travel{
+  0%{left:0;opacity:0;}
+  10%{opacity:1;}
+  90%{opacity:1;}
+  100%{left:95%;opacity:0;}
+}
+
+/* COUNTDOWN */
+.countdown{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:25px;
+}
+
+.time-box{
+  background:rgba(255,255,255,0.15);
+  padding:15px 22px;
+  border-radius:18px;
+  min-width:90px;
+}
+
+.time-box h3{
+  font-size:30px;
+  color:#ff85c2;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-text" id="bgText"></div>
+<nav>
+<a href="#p1">Start</a>
+<a href="#p5">Journey</a>
+<a href="#p10">Feelings</a>
+<a href="#p15">Countdown</a>
+<a href="#p20">Forever</a>
+</nav>
+
+<div class="floating" id="floating"></div>
+
+<section id="p1">
+<div class="glass">
+<h1>Kasturi ❤️</h1>
+<p>
+Your name lives quietly in my heart.  
+Even when we fight, even when we don’t talk,  
+it never leaves — it only waits.
+</p>
+</div>
+</section>
+
+<section>
+<div class="glass">
+<h2>Long Distance</h2>
+<p>
+From Munger, Bihar to Orissa,  
+love learned how to survive without touch,  
+without presence, without certainty — and still stay strong.
+</p>
+</div>
+</section>
+
+<section id="p5">
+<div class="glass">
+<h2>Our Journey ✈️</h2>
+<p>
+Every thought travels faster than any train,  
+every feeling crosses states without asking permission.
+</p>
+<div class="journey">
+  <div class="city" id="munger">Munger, Bihar</div>
+  <div class="city" id="orissa">Orissa</div>
+  <div class="path"></div>
+  <div class="heart-travel">❤️</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="glass">
+<h2>Fights & Love</h2>
+<p>
+We fight because we care deeply.  
+But after every fight, love stays — stronger, calmer, more real.
+</p>
+</div>
+</section>
+
+<section id="p15">
+<div class="glass">
+<h2>Until We Meet 💫</h2>
+<p>25 October 2025 — the day distance ends.</p>
+<div class="countdown">
+  <div class="time-box"><h3 id="days">0</h3>Days</div>
+  <div class="time-box"><h3 id="hours">0</h3>Hours</div>
+  <div class="time-box"><h3 id="minutes">0</h3>Minutes</div>
+  <div class="time-box"><h3 id="seconds">0</h3>Seconds</div>
+</div>
+</div>
+</section>
+
+<section id="p20">
+<div class="glass">
+<h2>Always</h2>
+<p>
+No matter how long the road is,  
+I choose you — again and again.
+</p>
+</div>
+</section>
+
+<script>
+/* Floating hearts */
+const floating=document.getElementById("floating");
+const emojis=["❤️","✨","⭐","💖"];
+
+setInterval(()=>{
+  const s=document.createElement("span");
+  s.innerText=emojis[Math.floor(Math.random()*emojis.length)];
+  s.style.left=Math.random()*100+"vw";
+  s.style.animationDuration=(6+Math.random()*6)+"s";
+  floating.appendChild(s);
+  setTimeout(()=>s.remove(),12000);
+},300);
+
+/* Background KASTURI */
+const bg=document.getElementById("bgText");
+for(let i=0;i<20;i++){
+  const t=document.createElement("span");
+  t.innerText="KASTURI";
+  t.style.top=Math.random()*100+"vh";
+  t.style.animationDuration=(20+Math.random()*30)+"s";
+  bg.appendChild(t);
+}
+
+/* COUNTDOWN (FIXED) */
+const targetDate = new Date("2025-10-25T00:00:00").getTime();
+
+setInterval(()=>{
+  const now = new Date().getTime();
+  const diff = targetDate - now;
+
+  if(diff <= 0) return;
+
+  document.getElementById("days").innerText =
+    Math.floor(diff / (1000 * 60 * 60 * 24));
+
+  document.getElementById("hours").innerText =
+    Math.floor((diff / (1000 * 60 * 60)) % 24);
+
+  document.getElementById("minutes").innerText =
+    Math.floor((diff / (1000 * 60)) % 60);
+
+  document.getElementById("seconds").innerText =
+    Math.floor((diff / 1000) % 60);
+},1000);
+</script>
+
+</body>
+</html>
